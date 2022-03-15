@@ -2,7 +2,7 @@ poseCallback - outputs current position in console. For testing purposes
 
 
 imuRedirect - extracts acceleration and gravitation vetorfrom received data. Calculates velovitu based on readings
-receives data from phone accelerator through assigned node
+receives data from phone accelerator through assigned node.
 more in-depth explanation for quaterions trandormatopns can be found here: https://en.wikipedia.org/wiki/Quaternions_and_spatial_rotation
 
 
