@@ -1,4 +1,4 @@
-this file contains a lot of configs, but the main one to configure listed bellow.
+this file contains a lot of configs, but the main one to configure listed bellow.\
 \
 \
 * frequency\
