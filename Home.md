@@ -8,6 +8,6 @@ speed2.launch  - Starts the node and attached package. Config is estimated insid
 \
 Used packages:\
 \
-robot_pose_ekf(https://github.com/ros-planning/robot_pose_ekf) - package, allowing to estimate robot position based on multiple sensors. This package used to get accelerations and gravity vector.\
-gps_umd(https://github.com/swri-robotics/gps_umd) - package, used to estimate gravity vector from given data.\
+[robot_pose_ekf](https://github.com/ros-planning/robot_pose_ekf) - package, allowing to estimate robot position based on multiple sensors. This package used to get accelerations and gravity vector.\
+[gps_umd](https://github.com/swri-robotics/gps_umd) - package, used to estimate gravity vector from given data.\
 
